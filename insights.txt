@@ -1,0 +1,6 @@
+Dataset: demo. 60 cleaned articles; 12 held-out test articles.
+Test accuracy: 100.00%; majority baseline: 50.00%; macro F1: 1.000.
+Class counts: {'FAKE': 30, 'REAL': 30}.
+Cleaning removed 1 exact duplicates and 1 invalid/empty rows.
+A text classifier learns dataset-specific wording, not independently verified facts. Publisher bias, near-duplicates and topic drift can inflate scores.
+Synthetic demo results are for testing only.

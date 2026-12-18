@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/Fake.csv
+data/True.csv
+outputs/*/model.joblib
